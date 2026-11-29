@@ -1,4 +1,4 @@
-# AuraVeZly Scraper Website
+# AurVeZly Scraper Website
 
 A Python-based web scraper built on top of **Playwright** + **playwright-stealth** that mirrors a website's frontend assets (HTML, CSS, JS, images) locally, for learning and reference purposes.
 
@@ -31,7 +31,7 @@ playwright install chrome
 1. Run the script:
 
    ```bash
-   python auravezly_scraper.py
+   python aurvezly_scraper.py
    ```
 
 2. Enter the local folder path where you want the mirrored site saved.
